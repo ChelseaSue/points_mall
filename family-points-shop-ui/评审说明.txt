@@ -1,0 +1,33 @@
+﻿家庭积分商城 · 评审说明
+
+当前商城的安装和访问方式见上级目录的 README.md。以下是静态评审版本的流程记录和配图说明。
+
+评审版本解压后可直接用浏览器打开 index.html，默认进入小宇的商城，余额为 120 积分。评审数据保存在当前浏览器，两端通过右上角按钮切换查看。
+
+试用流程
+1. 用小宇兑换「游戏 30 分钟」，余额从 120 变为 70。
+2. 从「申请积分」填写完成事项及 20 积分，提交后在「我的记录」查看审核状态。
+3. 点右上角「家长端」，点「填写示例账号」再登录。在家长待办中批准小宇的申请，回到孩子端可见 90 积分。
+4. 家长在「兑换交付」中选择「标记已交付」，或选择「取消并退分」退回该笔兑换积分。
+5. 可在「商品」中上传文件新增商品，在「用户」中添加孩子或重置 PIN。
+
+积分任务流程
+1. 在家长端「积分任务」点「发布任务」，填任务名称、奖励积分及完成说明，并选择发布给所有孩子或其中一个孩子。
+2. 孩子端打开「积分任务」，在对应任务上点「完成并提交」。状态变成待审核，积分余额保持原值。
+3. 家长从「待办 → 积分申请」批准该任务的完成记录。孩子端显示已通过，奖励积分到账。
+4. 同一个孩子每项任务可领取一次奖励。申请被驳回时，孩子可以查看家长留言并重新提交。
+
+示例登录资料
+家长邮箱 parent@example.test，验证码 246810。
+家庭码 HAPPY6，小宇 PIN 1234，小葵 PIN 2468。
+孩子端头像菜单提供家庭码绑定和切换账户的操作。
+
+界面预览
+预览目录内有 15 张 PNG，覆盖 iPad 横屏与竖屏、选择孩子、兑换确认、积分申请及记录，还有手机家长待办、审批、交付、商品编辑、新增用户，以及积分任务的发布、提交、审批和到账。
+
+商品配图
+assets/rewards.png 使用内置 imagegen 生成。提示词为下列英文原文。
+
+Create ONE landscape 3-column by 2-row seamless contact sheet of six photorealistic product photographs for a primary school child's family rewards store. Each equal rectangular tile is framed as a separate product photo with one centered item, significant crop-safe room on all sides (item occupies about 58% of tile width and height), soft daylight, soft shadows, top-down three-quarter still life, sophisticated friendly colors. Absolutely exact regular divisions at x=one-third and two-thirds and y=one-half. No borders, no gutters. No words, no lettering, no digits, no logos, no watermark, no people. Top left: a single closed forest-green clothbound picture book lying diagonally with a whimsical illustrated bear and a little yellow moon on the cover, warm butter-yellow surface. Top center: neat dark forest-green wireless game controller with black buttons on salmon pink seamless surface; clearly recognizable silhouette. Top right: a small bright illustrated wooden children's jigsaw puzzle laid on a pale sage green surface, with a few loose pieces beside. Bottom left: a neatly arranged set of vivid colored pencils in a kraft paper box on warm peach surface. Bottom center: a little mint green and cream instant camera on powder blue surface. Bottom right: a group of tactile wooden blocks in warm primary colors on pale lavender surface. Match light and angle across all six tiles. Clean premium family lifestyle e-commerce photography. This is an image asset contact sheet, no UI, no title or framing.
+
+

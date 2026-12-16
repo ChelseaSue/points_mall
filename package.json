@@ -1,0 +1,17 @@
+{
+  "name": "family-points-shop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24.15 <25" },
+  "scripts": {
+    "start": "node server/index.js",
+    "setup": "node server/maintenance.js setup",
+    "backup": "node server/maintenance.js backup",
+    "restore": "node server/maintenance.js restore",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
